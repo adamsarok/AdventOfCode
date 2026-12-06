@@ -20,13 +20,27 @@ public class Day02 : IAocSolver {
 	public long SolvePart1(string[] input) {
 		char curr = 'r';
 		int acc = 0;
-		input.ForEach(x => x.ForEach(next => {
+		input.First().ForEach(next => {
 			acc += GetDistance(curr, next);
 			curr = next;
-		}));
+		});
 		return acc;
 	}
 	public long SolvePart2(string[] input) {
-		return 0;
+		var roygbCounts = input
+			.First()
+			.GroupBy(x => x)
+			.ToDictionary(x => x.Key, x => x.Count());
+		char curr = 'r';
+		int acc = 0;
+		while (true) {
+			var next = roygbCounts
+				.Where(x => x.Value > 0)
+				.OrderByDescending(x => GetDistance(curr, x.Key)).FirstOrDefault();
+			if (next.Value == 0) return acc;
+			roygbCounts[next.Key]--;
+			acc += GetDistance(curr, next.Key);
+			curr = next.Key;
+		}
 	}
 }
