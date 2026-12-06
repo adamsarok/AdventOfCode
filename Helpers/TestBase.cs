@@ -1,4 +1,4 @@
-﻿using Xunit.Abstractions;
+﻿using Xunit;
 
 namespace Helpers;
 public class TestBase(ITestOutputHelper output) {
