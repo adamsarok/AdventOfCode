@@ -1,6 +1,8 @@
 
 using Helpers;
 
+[assembly: Xunit.CaptureConsole]
+
 namespace Year2026Tests;
 
 public class Day03Tests(ITestOutputHelper output) : TestBase(output) {
