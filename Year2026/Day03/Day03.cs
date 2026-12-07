@@ -63,17 +63,19 @@ public class Day03 : IAocSolver {
 			}
 			return acc;
 		}
-		private long CheckAllTreesFrom(Vec vec) {
+		private long CheckAllTreesFrom(Vec top) {
 			long acc = 0;
-			for (int y = 0; y < input.Length - 1; y++) {
-				for (int x = vec.x; x < input[y].Length - 1; x++) {
-					if (input[y][x] == '#') {
-						int dx = x - vec.x; //get vector from absolute coordinates
-						int dy = y - vec.y;
-						var left = new Vec(vec.x - dy, vec.y + dx);
-						var bottom = new Vec(x - dy, y + dy);
-						if (IsTree(left) && IsTree(bottom)) acc++;
-						Console.WriteLine($"Tree found [{vec.x},{vec.y}][{x},{y}][{left.x},{left.y}][{bottom.x},{bottom.y}]");
+			for (int rightY = top.y; rightY < input.Length; rightY++) {
+				for (int rightX = top.x; rightX < input[rightY].Length; rightX++) {
+					if ((rightX > top.x || rightY > top.y) && input[rightY][rightX] == '#') {
+						int dx = rightX - top.x; //get vector from absolute coordinates
+						int dy = rightY - top.y;
+						var left = new Vec(top.x - dy, top.y + dx);
+						var bottom = new Vec(rightX - dy, rightY + dx);
+						if (IsTree(left) && IsTree(bottom)) {
+							acc++;
+							//Console.WriteLine($"Tree found [{top.x},{top.y}][{rightX},{rightY}][{left.x},{left.y}][{bottom.x},{bottom.y}]");
+						}
 					}
 				}
 			}
