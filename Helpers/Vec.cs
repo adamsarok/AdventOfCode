@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Helpers {
+﻿namespace Helpers {
 	public record Vec(int x, int y) : IComparable<Vec> {
 		public static Vec operator +(Vec a, Vec b) =>
 			new Vec(a.x + b.x, a.y + b.y);
@@ -28,5 +22,7 @@ namespace Helpers {
 			if (x == other.x && y == other.y) return 0;
 			return (x * x + y * y).CompareTo(other.x * other.x + other.y * other.y);
 		}
+
+		public override string ToString() => $"({x},{y})";
 	}
 }

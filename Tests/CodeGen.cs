@@ -4,7 +4,7 @@ namespace Codegen {
 	public class CodeGen {
 
 		[Theory]
-		[InlineData(2025)]
+		[InlineData(2026)]
 		public void GenerateYear(int year) {
 			for (int i = 1; i <= 25; i++) {
 				string baseDir = AppContext.BaseDirectory;
@@ -103,7 +103,6 @@ public class Day{dayStr} : IAocSolver {{
 			var dayStr = day.ToString("00");
 			return $@"
 using Helpers;
-using Xunit.Abstractions;
 
 namespace Year{year}Tests;
 

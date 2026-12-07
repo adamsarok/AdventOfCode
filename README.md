@@ -1,6 +1,16 @@
-Advent of Code Solutions
+🎄 Advent of Code Solutions
 
-*Started in 2024. Mostly C#, Year 2020 in TypeScript, Year 2018 in Python.*
+My collection of solutions to Advent of Code.
+
+I started participating in 2024 and have been working my way through previous years' challenges. 
+This repo contains C# solutions - you can find 2020 solutions in TypeScript https://github.com/adamsarok/AdventOfCode-2020-ts and 2018 solutions in Python https://github.com/adamsarok/AdventOfCode-2018-py.
+
+In 2025, I thought: why bother coding manually, when Ai can do it for you? Generating the solutions with Ai is cheating and I learn nothing from it, so I skipped 2025 altogether.
+Now I feel its actually a fun challenge to solve the problems myself, so I plan to finish 2026.
+
+[![2026](https://img.shields.io/badge/2026-6*-yellow)](https://adventofcode.com/)
+
+[![2025](https://img.shields.io/badge/2025-0*-red)](https://adventofcode.com/)
 
 [![2024](https://img.shields.io/badge/2024-50*-green)](https://adventofcode.com/)
 
@@ -22,4 +32,4 @@ Advent of Code Solutions
 
 [![2015](https://img.shields.io/badge/2015-0*-red)](https://adventofcode.com/)
 
-[![Total](https://img.shields.io/badge/Total*-185*-yellow)](https://adventofcode.com/)
+[![Total](https://img.shields.io/badge/Total*-191*-yellow)](https://adventofcode.com/)
