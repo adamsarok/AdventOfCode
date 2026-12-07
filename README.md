@@ -1,7 +1,5 @@
 🎄 Advent of Code Solutions
 
-My collection of solutions to Advent of Code.
-
 I started participating in 2024 and have been working my way through previous years' challenges. 
 This repo contains C# solutions - you can find 2020 solutions in TypeScript https://github.com/adamsarok/AdventOfCode-2020-ts and 2018 solutions in Python https://github.com/adamsarok/AdventOfCode-2018-py.
 
