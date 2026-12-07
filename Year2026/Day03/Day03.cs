@@ -35,52 +35,43 @@ public class Day03 : IAocSolver {
 		}
 
 		public long SolvePart2() {
-			//rotated squares contain two mirrored triangles
-			//or the "top" basically copied some distance below (same as normal squares
 			/*
-			.#...
-			....#   <- t1
+			.#...   top
+			....#   right
 			.....
-			#....
-			...#.   <- t2
-
-			..#..
-			.....
-			#...#  x-2,y+2 x+2, y+2 
-			.....
-			..#..  x, y+4
+			#....   left
+			...#.   bottom
 			*/
 			//1. start from top left
-			//2. there is tree at x+3, y+1 -> Vec(+3, +1)
-			//3. check if there is a tree at x-1, y+3 -> Vec(-1, +3)
-			//4. check if there is a tree at x+2, y+4 -> From 3rd point, Vec(-1, +3) + Vec(+3, +1)
+			//2. right: there is tree at x+3, y+1 -> we are checking left and bottom with Vec(+3, +1)
+			//3. left: check if there is a tree at top + (-1, +3)
+			//4. bottom: check if there is a tree at right + (-1, +3)
 			//Step 4 is (-y, x) + (x, y)
-			long acc = 0;
 			for (int y = 0; y < input.Length - 1; y++) {
 				for (int x = 0; x < input[y].Length - 1; x++) {
-					if (input[y][x] == '#') acc += CheckAllTreesFrom(new Vec(x, y));
+					if (input[y][x] == '#') CollectAllSquaresFrom(new Vec(x, y));
 				}
 			}
-			return acc;
+			return squares.Count;
 		}
-		private long CheckAllTreesFrom(Vec top) {
-			long acc = 0;
+		private void CollectAllSquaresFrom(Vec top) {
 			for (int rightY = top.y; rightY < input.Length; rightY++) {
 				for (int rightX = top.x; rightX < input[rightY].Length; rightX++) {
 					if ((rightX > top.x || rightY > top.y) && input[rightY][rightX] == '#') {
-						int dx = rightX - top.x; //get vector from absolute coordinates
-						int dy = rightY - top.y;
+						Vec right = new Vec(rightX, rightY);
+						int dx = right.x - top.x; //get vector from absolute coordinates
+						int dy = right.y - top.y;
 						var left = new Vec(top.x - dy, top.y + dx);
 						var bottom = new Vec(rightX - dy, rightY + dx);
 						if (IsTree(left) && IsTree(bottom)) {
-							acc++;
-							//Console.WriteLine($"Tree found [{top.x},{top.y}][{rightX},{rightY}][{left.x},{left.y}][{bottom.x},{bottom.y}]");
+							var vecs = new Vec[] { top, right, left, bottom }.OrderBy(v => v.x).ThenBy(v => v.y).ToList();
+							squares.Add(vecs[0].ToString() + "," + vecs[1].ToString() + "," + vecs[2].ToString() + "," + vecs[3].ToString());
 						}
 					}
 				}
 			}
-			return acc;
 		}
+		HashSet<string> squares = new HashSet<string>();
 	}
 	public long SolvePart1(string[] input) {
 		var forest = new Forest(input);
