@@ -17,7 +17,7 @@ This repo contains C# solutions. You can find:
 | 2020 | ![22*](https://img.shields.io/badge/22*-yellow) | [TypeScript](https://github.com/adamsarok/AdventOfCode-2020-ts) |
 | 2019 | ![50*](https://img.shields.io/badge/50*-green) | C# |
 | 2018 | ![6*](https://img.shields.io/badge/6*-yellow) | [Python](https://github.com/adamsarok/AdventOfCode-py) |
-| 2017 | ![12*](https://img.shields.io/badge/12*-yellow) | [Rust](https://github.com/adamsarok/advent-of-code-rust-2017) |
+| 2017 | ![19*](https://img.shields.io/badge/19*-yellow) | [Rust](https://github.com/adamsarok/advent-of-code-rust-2017) |
 | 2016 | ![0*](https://img.shields.io/badge/0*-red) | — |
 | 2015 | ![0*](https://img.shields.io/badge/0*-red) | — |
-| **Total** | ![205*](https://img.shields.io/badge/205*-yellow) | |
+| **Total** | ![212*](https://img.shields.io/badge/212*-yellow) | |
