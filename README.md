@@ -2,13 +2,17 @@
 
 I started participating in 2024 and have been working my way through previous years' challenges. 
 This repo contains C# solutions. You can find:
-- 2020 solutions in TypeScript https://github.com/adamsarok/AdventOfCode-2020-ts
-- 2018, 2025 solutions in Python https://github.com/adamsarok/AdventOfCode-py
-- 2017 solutions in Rust https://github.com/adamsarok/advent-of-code-rust-2017
+- 2020 solutions in TypeScript
+https://github.com/adamsarok/AdventOfCode-2020-ts
+- 2018, 2025 solutions in Python 
+https://github.com/adamsarok/AdventOfCode-py
+- 2017, 2026 solutions in Rust 
+https://github.com/adamsarok/advent-of-code-rust-2017 
+https://github.com/adamsarok/advent-of-code-rust-2026
 
 | Year | Progress | Solutions |
 |------|----------|-----------|
-| 2026 | ![6*](https://img.shields.io/badge/6*-yellow) | C# |
+| 2026 | ![8*](https://img.shields.io/badge/8*-yellow) | C# / [Rust](https://github.com/adamsarok/advent-of-code-rust-2026) |
 | 2025 | ![0*](https://img.shields.io/badge/2*-yellow) | [Python](https://github.com/adamsarok/AdventOfCode-py) |
 | 2024 | ![50*](https://img.shields.io/badge/50*-green) | C# |
 | 2023 | ![40*](https://img.shields.io/badge/40*-yellow) | C# |
@@ -17,7 +21,7 @@ This repo contains C# solutions. You can find:
 | 2020 | ![22*](https://img.shields.io/badge/22*-yellow) | [TypeScript](https://github.com/adamsarok/AdventOfCode-2020-ts) |
 | 2019 | ![50*](https://img.shields.io/badge/50*-green) | C# |
 | 2018 | ![6*](https://img.shields.io/badge/6*-yellow) | [Python](https://github.com/adamsarok/AdventOfCode-py) |
-| 2017 | ![19*](https://img.shields.io/badge/19*-yellow) | [Rust](https://github.com/adamsarok/advent-of-code-rust-2017) |
+| 2017 | ![24*](https://img.shields.io/badge/24*-yellow) | [Rust](https://github.com/adamsarok/advent-of-code-rust-2017) |
 | 2016 | ![0*](https://img.shields.io/badge/0*-red) | — |
 | 2015 | ![0*](https://img.shields.io/badge/0*-red) | — |
-| **Total** | ![212*](https://img.shields.io/badge/212*-yellow) | |
+| **Total** | ![219*](https://img.shields.io/badge/219*-yellow) | |
