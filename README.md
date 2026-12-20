@@ -12,7 +12,7 @@ https://github.com/adamsarok/advent-of-code-rust-2026
 
 | Year | Progress | Solutions |
 |------|----------|-----------|
-| 2026 | ![8*](https://img.shields.io/badge/8*-yellow) | C# / [Rust](https://github.com/adamsarok/advent-of-code-rust-2026) |
+| 2026 | ![13*](https://img.shields.io/badge/13*-yellow) | C# / [Rust](https://github.com/adamsarok/advent-of-code-rust-2026) |
 | 2025 | ![0*](https://img.shields.io/badge/2*-yellow) | [Python](https://github.com/adamsarok/AdventOfCode-py) |
 | 2024 | ![50*](https://img.shields.io/badge/50*-green) | C# |
 | 2023 | ![40*](https://img.shields.io/badge/40*-yellow) | C# |
@@ -24,4 +24,4 @@ https://github.com/adamsarok/advent-of-code-rust-2026
 | 2017 | ![24*](https://img.shields.io/badge/24*-yellow) | [Rust](https://github.com/adamsarok/advent-of-code-rust-2017) |
 | 2016 | ![0*](https://img.shields.io/badge/0*-red) | — |
 | 2015 | ![0*](https://img.shields.io/badge/0*-red) | — |
-| **Total** | ![219*](https://img.shields.io/badge/219*-yellow) | |
+| **Total** | ![224*](https://img.shields.io/badge/224*-yellow) | |
