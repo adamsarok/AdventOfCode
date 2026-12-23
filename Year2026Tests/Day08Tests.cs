@@ -6,7 +6,7 @@ namespace Year2026Tests;
 public class Day08Tests(ITestOutputHelper output) : TestBase(output) {
 	[Fact]
 	public void TestPart1() {
-		Solve(new SolverParams(2026, 8, 1, true, new Year2026.Day08()));
+		Assert.Equal(0L, Solve(new SolverParams(2026, 8, 1, true, new Year2026.Day08())));
 	}
 	[Fact]
 	public void SolvePart1() {
@@ -14,7 +14,7 @@ public class Day08Tests(ITestOutputHelper output) : TestBase(output) {
 	}
 	[Fact]
 	public void TestPart2() {
-		Solve(new SolverParams(2026, 8, 2, true, new Year2026.Day08()));
+		Assert.Equal(0L, Solve(new SolverParams(2026, 8, 2, true, new Year2026.Day08())));
 	}
 	[Fact]
 	public void SolvePart2() {
