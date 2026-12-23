@@ -1,4 +1,4 @@
-﻿using System.Xml.Linq;
+using System.Xml.Linq;
 
 namespace Codegen {
 	public class CodeGen {
@@ -109,7 +109,7 @@ namespace Year{year}Tests;
 public class Day{dayStr}Tests(ITestOutputHelper output) : TestBase(output) {{
 	[Fact]
 	public void TestPart1() {{
-		Solve(new SolverParams({year}, {day}, 1, true, new Year{year}.Day{dayStr}()));
+		Assert.Equal(0L, Solve(new SolverParams({year}, {day}, 1, true, new Year{year}.Day{dayStr}())));
 	}}
 	[Fact]
 	public void SolvePart1() {{
@@ -117,7 +117,7 @@ public class Day{dayStr}Tests(ITestOutputHelper output) : TestBase(output) {{
 	}}
 	[Fact]
 	public void TestPart2() {{
-		Solve(new SolverParams({year}, {day}, 2, true, new Year{year}.Day{dayStr}()));
+		Assert.Equal(0L, Solve(new SolverParams({year}, {day}, 2, true, new Year{year}.Day{dayStr}())));
 	}}
 	[Fact]
 	public void SolvePart2() {{
